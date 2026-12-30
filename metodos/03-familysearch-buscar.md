@@ -25,7 +25,7 @@ Serve para o modo navegador, no aplicativo de computador, aba Code. O navegador 
 
 Exemplo inventado: Rita Curió entra na conta, escreve "já entrei" e diz "o Bento Jatobá já está lá, com o código XXXX-XXX: ligue a minha família nele e me mostre antes de salvar".
 
-Testado em 29/12/2026, no aplicativo para Mac. No Windows, não testei. *Engana:* a busca que cai na tela de entrada não é zero, e a mudança pedida naquela hora não foi feita.
+Testado em 29/12/2026, no aplicativo para Mac. No Windows, não testei. *Engana:* a busca que cai na tela de entrada não é zero, e a mudança pedida naquela hora não foi feita. Dica de [crisovza](https://github.com/crisovza), no [PR 521](https://github.com/jotage0410/genealogia-brasil/pull/521).
 
 ## As quatro buscas
 
